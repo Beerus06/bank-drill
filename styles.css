@@ -1,0 +1,152 @@
+ :root {
+  --purple: #452477;
+  --deep: #32145f;
+  --lav: #eee8fa;
+  --ink: #292333;
+  --muted: #6d6877;
+  --line: #e5e0ed;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #f4f2f8;
+  color: var(--ink);
+  font-family: Arial, "Noto Sans Gujarati", sans-serif;
+}
+.top {
+  background: var(--lav);
+  color: #38235f;
+  padding: 12px 5%;
+  display: flex;
+  justify-content: flex-end;
+  gap: 24px;
+  font-size: 14px;
+  flex-wrap: wrap;
+}
+.brand {
+  background: #fff;
+  padding: 20px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #eee;
+}
+.brandname { display: flex; align-items: center; min-width: 0; }
+.bank-logo {
+  display: block;
+  width: min(270px, 65vw);
+  height: auto;
+  object-fit: contain;
+}
+.menu {
+  background: var(--deep);
+  color: white;
+  padding: 12px 18px;
+  border-radius: 5px;
+  font-size: 22px;
+}
+.banner {
+  background: linear-gradient(110deg, rgba(44,20,75,.92), rgba(69,36,119,.82)),
+              linear-gradient(135deg, #b7a3cf, #eee8fa);
+  color: white;
+  padding: 62px 8%;
+  min-height: 250px;
+}
+.banner small { font-size: 16px; font-weight: bold; }
+.banner h1 { font-size: clamp(30px, 5vw, 44px); margin: 16px 0; }
+.banner p { font-size: 17px; line-height: 1.8; max-width: 760px; }
+.wrap { max-width: 900px; margin: 38px auto; padding: 0 18px; }
+.demo {
+  background: #fff3d7;
+  color: #704c00;
+  border: 1px solid #efd79a;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 13px;
+  font-weight: bold;
+  text-align: center;
+  letter-spacing: .1px;
+}
+.panel {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 34px;
+  margin-top: 20px;
+  box-shadow: 0 8px 28px #27154a0c;
+}
+.subject {
+  font-size: 14px;
+  color: var(--muted);
+  border-bottom: 1px solid #eee;
+  padding-bottom: 18px;
+  margin-bottom: 25px;
+}
+h2 { color: var(--deep); font-size: 23px; }
+.panel p { line-height: 2; font-size: 16px; }
+.primary, .secondary {
+  display: inline-block;
+  border: 0;
+  background: var(--purple);
+  color: #fff;
+  text-decoration: none;
+  padding: 15px 25px;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  text-align: center;
+}
+.primary:hover { background: var(--deep); }
+.form-panel { max-width: 680px; margin: 0 auto; }
+.form-intro { text-align: center; color: var(--muted); margin: 0 0 26px; }
+.field { margin: 18px 0; }
+.field label {
+  display: block;
+  color: var(--deep);
+  font-weight: bold;
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+.field input {
+  width: 100%;
+  padding: 14px 13px;
+  border: 1px solid #dcd5e8;
+  border-radius: 5px;
+  font: inherit;
+  font-size: 15px;
+  background: #fff;
+}
+.field input:focus {
+  outline: 2px solid #bba8da;
+  border-color: var(--purple);
+}
+.actions { text-align: center; margin-top: 26px; }
+.status {
+  min-height: 28px;
+  margin: 18px 0 0;
+  text-align: center;
+  color: var(--deep);
+  font-weight: bold;
+  line-height: 1.8;
+}
+.debrief {
+  max-width: 680px;
+  margin: 18px auto 0;
+  color: #77717f;
+  font-size: 12px;
+  line-height: 1.8;
+  text-align: center;
+}
+footer {
+  text-align: center;
+  color: #777;
+  padding: 28px;
+  font-size: 12px;
+}
+@media (max-width: 600px) {
+  .top { justify-content: center; gap: 12px; }
+  .panel { padding: 22px; }
+  .banner { padding: 42px 7%; }
+  .brand { padding-top: 16px; padding-bottom: 16px; }
+}
